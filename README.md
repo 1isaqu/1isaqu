@@ -22,14 +22,15 @@ Looking for internship and junior roles in data, ML and applied AI.
 
 ## Work projects, rebuilt on synthetic data
 
-Public versions of things I built at work. They contain no company data: the demos and tests run on invented data. Two of them also report one run on a public dataset, and the table says which.
+Public versions of systems I built at work, rebuilt on invented data. No company data.
+
 | Project | What it does | Built with |
 |---|---|---|
-| [collection-queue-ranker](https://github.com/1isaqu/collection-queue-ranker) | Orders the collection queue by expected recovery. The top 20% of the queue holds 63% of the recovered value, against 51% for the simple rule. Time split that avoids leakage. | LightGBM, MLflow |
+| [collection-queue-ranker](https://github.com/1isaqu/collection-queue-ranker) | LightGBM ranker that orders a work queue by expected recovery, with a leakage-safe time split. On a public credit-card dataset (UCI, 30,000 clients), the top 20% of the queue captures 63% of next month's payments, against 51% for the largest-balance rule. | LightGBM, MLflow |
 | [llm-agent-evals](https://github.com/1isaqu/llm-agent-evals) | A tool-calling analytics agent and the harness that tests it: golden scenarios, eight assertion layers, step and time limits, circuit breaker. CI runs without API keys. | Python stdlib |
 | [collections-analytics-api](https://github.com/1isaqu/collections-analytics-api) | Read-only analytics service with 56 routes, cache, connection pool and auth. Tests fail when the OpenAPI contract drifts. | FastAPI, SQL Server |
 | [query-verification-gates](https://github.com/1isaqu/query-verification-gates) | Four checks a number from analytical SQL has to pass before it gets reported. Exits non-zero on failure, so it runs in a pipeline. | Python, SQL |
-| [call-pace-forecast](https://github.com/1isaqu/call-pace-forecast) | Hourly forecast of call volume, scored with one walk-forward protocol. The simple model stays unless a challenger clearly beats it. | LightGBM, KNN |
+| [call-pace-forecast](https://github.com/1isaqu/call-pace-forecast) | Hourly call-volume forecast scored with one walk-forward protocol. The simple baseline stays unless a challenger clearly beats it. On a public call-center dataset (about 444,000 calls), the quantile model cuts error by 14% on the busiest service type. | LightGBM, KNN |
 | [delinquency-eda-pipeline](https://github.com/1isaqu/delinquency-eda-pipeline) | Staged analysis of overdue receivables: drift, censoring, cleaning and a days-to-pay model. | Pandas |
 
 ## Personal projects
