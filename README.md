@@ -22,8 +22,7 @@ Looking for internship and junior roles in data, ML and applied AI.
 
 ## Work projects, rebuilt on synthetic data
 
-Public versions of things I built at work. Every table and number in these repos is invented. No real data.
-
+Public versions of things I built at work. They contain no company data: the demos and tests run on invented data. Two of them also report one run on a public dataset, and the table says which.
 | Project | What it does | Built with |
 |---|---|---|
 | [collection-queue-ranker](https://github.com/1isaqu/collection-queue-ranker) | Orders the collection queue by expected recovery. The top 20% of the queue holds 63% of the recovered value, against 51% for the simple rule. Time split that avoids leakage. | LightGBM, MLflow |
