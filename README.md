@@ -22,7 +22,9 @@ Looking for internship and junior roles in data, ML and applied AI.
 
 ## Work projects, rebuilt on synthetic data
 
-Public versions of systems I built at work, rebuilt on invented data. No company data.
+## Work projects, rebuilt on synthetic and public data
+
+Public versions of systems I built at work, rebuilt on synthetic and public data. No company data.
 
 | Project | What it does | Built with |
 |---|---|---|
