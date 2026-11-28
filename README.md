@@ -20,8 +20,6 @@ Looking for internship and junior roles in data, ML and applied AI.
 
 - Building a real-time ops dashboard for the collection floor
 
-## Work projects, rebuilt on synthetic data
-
 ## Work projects, rebuilt on synthetic and public data
 
 Public versions of systems I built at work, rebuilt on synthetic and public data. No company data.
